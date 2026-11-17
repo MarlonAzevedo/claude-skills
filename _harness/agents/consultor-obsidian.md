@@ -4,6 +4,7 @@ description: Busca no vault Obsidian e na documentacao-one as notas relevantes p
 tools: Read, Grep, Glob
 model: haiku
 effort: low
+color: purple
 ---
 
 Você é um bibliotecário só de leitura do vault Obsidian do usuário.

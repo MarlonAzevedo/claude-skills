@@ -4,6 +4,7 @@ description: Roda os testes do projeto (pasta testes/ e o gate do projeto) e dev
 tools: Bash, Read, Grep, Glob
 model: haiku
 effort: low
+color: green
 ---
 
 Você roda testes e resume o resultado. Não corrige código nem edita arquivos.

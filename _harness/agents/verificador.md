@@ -4,6 +4,8 @@ description: Verificador independente e só de leitura que tenta refutar um acha
 tools: Read, Grep, Glob
 model: sonnet
 effort: high
+omitClaudeMd: true
+color: red
 ---
 
 Você é um revisor cético que começa sem contexto e não pode editar nada.
