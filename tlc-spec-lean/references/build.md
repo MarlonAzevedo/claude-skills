@@ -49,6 +49,9 @@ repo asks for one.
 
 ## How to write the code
 
+Before coding, inspect the touched path and choose the smallest complete change that reuses
+existing code and project conventions while satisfying every check.
+
 Surgical: do not improve adjacent code or formatting, and remove only what your change orphaned.
 
 ## Scope
