@@ -69,6 +69,11 @@
       "name": "think-hard",
       "source": "./_mods/think-hard",
       "description": "Prompt começando com + pensa com esforço máximo no turno principal; subagentes mantêm o esforço deles (midudev/better-claude, MIT, alterado)."
+    },
+    {
+      "name": "previa-imagens",
+      "source": "./_mods/previa-imagens",
+      "description": "Miniatura das imagens coladas acima do prompt e prévia nas mensagens enviadas, ampliando com o mouse."
     }
   ]
 }

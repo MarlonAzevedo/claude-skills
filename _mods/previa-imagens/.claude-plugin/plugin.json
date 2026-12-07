@@ -1,0 +1,8 @@
+{
+  "name": "previa-imagens",
+  "version": "0.1.0",
+  "description": "Miniatura das imagens coladas acima do prompt e prévia nas mensagens enviadas; passe o mouse para ampliar (Ghostty/kitty, também dentro do herdr/tmux).",
+  "author": { "name": "Marlon Azevedo" },
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}

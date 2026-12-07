@@ -59,7 +59,7 @@ Os mods (`_mods/`) formam o marketplace `claude-mods`, descrito em `.claude-plug
 ```bash
 claude plugin marketplace add ~/.claude/skills          # pela pasta
 # claude plugin marketplace add MarlonAzevedo/claude-skills   # pelo GitHub
-for m in arvore-arquivos alerta-cache guarda-encoding lembrete-doc-one context-bar usage-meter replay-theater cache-clock use-haiku think-hard; do claude plugin install "$m@claude-mods" --scope user; done
+for m in arvore-arquivos alerta-cache guarda-encoding lembrete-doc-one context-bar usage-meter replay-theater cache-clock use-haiku think-hard previa-imagens; do claude plugin install "$m@claude-mods" --scope user; done
 ```
 
 O painel do herdr (`_herdr/`) entra por link na pasta de mods do herdr-app:
@@ -107,6 +107,7 @@ Claude Code lê direto daqui: editou um mod, rode `/reload-plugins` ou abra outr
 | `after` | Fila de prompts: `/after <tarefa>` roda depois da tarefa atual, sem interromper; `/after` mostra e edita a fila | [midudev/better-claude](https://github.com/midudev/better-claude), MIT |
 | `use-haiku` | Prompt começando com `_` roda o turno principal no Haiku; os subagentes mantêm o modelo definido neles | midudev/better-claude, MIT, alterado: não força os subagentes |
 | `think-hard` | Prompt começando com `+` pensa com esforço máximo no turno principal; os subagentes mantêm o esforço definido neles | midudev/better-claude, MIT, alterado: não força os subagentes |
+| `previa-imagens` | Miniatura das imagens coladas acima do prompt (copiada da área de transferência com `wl-paste`) e prévia nas mensagens enviadas; passe o mouse para ampliar. Funciona dentro do herdr porque envia a imagem em bytes PNG | própria |
 | `blast-radius` | Segura comandos destrutivos até a pessoa liberar. Fica no repositório, desinstalado | própria |
 
 As faixas acima do prompt seguem o protocolo `hooks/bands.ts` do hamzafer (uma coluna `bands`
