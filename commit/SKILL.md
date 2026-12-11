@@ -28,6 +28,7 @@ Sem resposta possível, faça só o commit. Fique na branch atual, seja ela qual
 Para cada arquivo modificado (`git diff --name-only HEAD`; em repositório sem commits, `git diff --cached --name-only` e `git status --short`):
 - **Encoding e quebras de linha iguais aos de antes:** compare `file` do arquivo com `git show HEAD:<arquivo> | file -`. Um `git diff` que troca o arquivo inteiro, ou que mostra `�`, indica encoding corrompido. Pare e avise.
 - **Nada de segredo:** `.env*`, `config.json` com credenciais, `configdb.php`, chaves e tokens nunca entram no `git add`. Se aparecerem no status, deixe de fora e avise.
+- **Só fontes e testes:** entram no `git add` os fontes do projeto e os testes (`testes/`). Planejamento e arquivos de trabalho (`.specs/`, planos, checks, verificações, rascunhos) ficam fora do git e são documentados no Obsidian (na ONE, `documentacao-one`); `AGENTS.md` e `.agents/` continuam versionados. Se aparecerem no status, deixe de fora e avise.
 
 ## 3. Commitar por grupo
 

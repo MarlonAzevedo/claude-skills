@@ -43,8 +43,9 @@ message:
 python3 <skill-dir>/scripts/check_commit.py --message "feat(billing): suspend on failed charge"
 ```
 
-When a slice's proofs are green, mark its checks complete in `checks.md`, and commit `.specs/` with
-the slice when the repo tracks it. No Co-Authored-By, Made-with or other agent trailer unless the
+When a slice's proofs are green, mark its checks complete in `checks.md`. `.specs/` is local and
+stays out of git (`.gitignore`): commit only the code and its tests (`testes/`); what matters in it
+(plan, decisions, checks, verification) is documented in the Obsidian (`documentacao-one` at ONE). No Co-Authored-By, Made-with or other agent trailer unless the
 repo asks for one.
 
 ## How to write the code
